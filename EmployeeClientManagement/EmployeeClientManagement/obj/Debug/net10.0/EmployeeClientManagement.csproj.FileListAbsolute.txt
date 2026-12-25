@@ -1,0 +1,15 @@
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/bin/Debug/net10.0/EmployeeClientManagement
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/bin/Debug/net10.0/EmployeeClientManagement.deps.json
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/bin/Debug/net10.0/EmployeeClientManagement.runtimeconfig.json
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/bin/Debug/net10.0/EmployeeClientManagement.dll
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/bin/Debug/net10.0/EmployeeClientManagement.pdb
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/EmployeeClientManagement.GeneratedMSBuildEditorConfig.editorconfig
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/EmployeeClientManagement.AssemblyInfoInputs.cache
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/EmployeeClientManagement.AssemblyInfo.cs
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/EmployeeClientManagement.csproj.CoreCompileInputs.cache
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/EmployeeClientManagement.sourcelink.json
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/EmployeeClientManagement.dll
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/refint/EmployeeClientManagement.dll
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/EmployeeClientManagement.pdb
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/EmployeeClientManagement.genruntimeconfig.cache
+/home/aid/Desktop/Sve/GitHub/Employee-Client-Management/EmployeeClientManagement/EmployeeClientManagement/obj/Debug/net10.0/ref/EmployeeClientManagement.dll
